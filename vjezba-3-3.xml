@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Osoba spol="M">
+
+    <Ime>Ivan</Ime>
+    <Prezime>Horvat</Prezime>
+
+    <MjestoStanovanja>
+        <Adresa>Vukovarska 10</Adresa>
+        <Grad>Split</Grad>
+        <Drzava>Hrvatska</Drzava>
+    </MjestoStanovanja>
+
+    <Kontakt>
+        <Mobitel>0911234567</Mobitel>
+        <KucniTelefon>021456789</KucniTelefon>
+        <Email>ivan@email.com</Email>
+    </Kontakt>
+
+</Osoba>
